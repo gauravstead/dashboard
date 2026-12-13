@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GATE CS · PYQ Topic Intelligence</title>
+<meta name="description" content="GATE CS previous-year questions 2024–2026 mapped to the syllabus, with yearwise topic analytics, searchable question bank and answer reveal.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#overview" aria-label="PYQ Topic Intelligence home">
+    <span class="brand-mark">G</span>
+    <span class="brand-text">
+      <strong>PYQ Topic Intelligence</strong>
+      <small>GATE CS · 2024–2026</small>
+    </span>
+  </a>
+  <nav id="main-nav" class="main-nav" aria-label="Sections"></nav>
+  <div class="top-actions">
+    <button class="icon-btn" id="theme-btn" title="Toggle light / dark theme" aria-label="Toggle light / dark theme">◐</button>
+  </div>
+</header>
+
+<main id="app" class="app"></main>
+
+<div id="modal-root" class="modal-root" aria-hidden="true"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="padding:2rem">This dashboard needs JavaScript enabled.</p></noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

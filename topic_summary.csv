@@ -1,0 +1,69 @@
+subject,group,topic_id,topic,questions,marks,papers_present,years_present,mcq,msq,nat
+Algorithms,Graph algorithms,algo-graph,"Traversals, MST & shortest paths",14,26,6,3,5,5,4
+Computer Organization & Architecture,Memory & I/O,coa-memory,"Memory hierarchy, cache mapping & performance",12,24,6,3,3,2,7
+Programming & Data Structures,Programming in C & recursion,pds-c,Programming in C,17,24,6,3,7,2,8
+Programming & Data Structures,Data structures,pds-trees,"Trees, BSTs & binary heaps",13,19,6,3,6,3,4
+Computer Networks,Network layer,cn-ipv4,"IPv4 — fragmentation, CIDR & NAT",12,18,6,3,4,4,4
+Operating System,Memory & files,os-memory,Memory management & virtual memory,10,18,6,3,1,3,6
+Theory of Computation,Regular languages & automata,toc-re-fa,Regular expressions & finite automata,10,17,6,3,2,5,3
+Compiler Design,Analysis & translation,cd-parsing,Parsing,9,16,6,3,4,4,1
+Digital Logic,Boolean algebra & minimisation,dl-boolean,"Boolean algebra & minimisation (algebraic, K-map, tabular)",10,16,6,3,3,7,0
+Databases,Constraints & normalization,db-normal,Integrity constraints & normal forms,9,15,6,3,1,6,2
+Engineering Mathematics,Probability & Statistics,em-rv-dist,Random variables & standard distributions,9,15,5,3,4,0,5
+Digital Logic,Number representation,dl-number,Number representation & arithmetic (fixed/floating point),10,13,6,3,3,5,2
+Theory of Computation,Context-free languages,toc-cfg-pda,Context-free grammars & push-down automata,8,12,6,3,2,5,1
+Computer Organization & Architecture,Instruction set & control,coa-isa,Instruction set & addressing modes,7,11,5,3,4,1,2
+Computer Organization & Architecture,Pipelining,coa-pipeline,Instruction pipelining & hazards,7,11,5,3,1,2,4
+Engineering Mathematics,Discrete Mathematics,em-graphs-matching-colouring,"Graphs — matching, colouring & covers",6,11,3,2,1,3,2
+Computer Networks,Data link layer,cn-datalink,"Error detection, MAC & Ethernet",5,10,4,3,3,0,2
+Theory of Computation,Context-free languages,toc-languages-pumping,Regular/context-free languages & pumping lemma,6,10,4,3,2,4,0
+Computer Networks,Transport & application,cn-tcp,TCP flow control & congestion control,6,9,5,3,2,2,2
+Databases,Storage & transactions,db-transactions,Transactions & concurrency control,7,9,5,3,3,4,0
+Programming & Data Structures,Programming in C & recursion,pds-recursion,Recursion,5,9,4,3,2,0,3
+Algorithms,"Searching, sorting & complexity",algo-search-sort-hash,"Searching, sorting & hashing",6,8,4,2,1,1,4
+Digital Logic,Circuit design,dl-combinational,Combinational circuit design,5,8,4,3,0,3,2
+Operating System,Processes & synchronization,os-process,"System calls, processes, threads & IPC",6,8,4,3,0,3,3
+Operating System,Scheduling,os-scheduling,CPU & I/O scheduling,5,8,5,3,4,0,1
+Programming & Data Structures,Data structures,pds-linear,"Arrays, stacks, queues & linked lists",4,8,4,3,0,3,1
+Databases,Storage & transactions,db-indexing,File organization & indexing (B/B+ trees),5,7,5,3,2,2,1
+Digital Logic,Circuit design,dl-sequential,Sequential circuit design,4,7,3,2,1,0,3
+Engineering Mathematics,Probability & Statistics,em-conditional,Conditional probability & Bayes theorem,5,7,3,3,1,1,3
+Compiler Design,Analysis & translation,cd-sdt,Syntax-directed translation,4,6,4,3,2,2,0
+Engineering Mathematics,Discrete Mathematics,em-groups,Monoids & groups,3,6,3,2,0,2,1
+Engineering Mathematics,Discrete Mathematics,em-recurrence,Recurrence relations,5,6,5,3,4,1,0
+Engineering Mathematics,Discrete Mathematics,em-sets,"Sets, relations, functions, partial orders & lattices",5,6,5,3,1,2,2
+Operating System,Processes & synchronization,os-sync,Concurrency & synchronization,3,6,3,2,1,2,0
+Algorithms,"Searching, sorting & complexity",algo-complexity,Asymptotic time & space complexity,4,5,3,3,4,0,0
+Compiler Design,Optimisation,cd-dataflow,"Data-flow analyses (constant propagation, liveness, CSE)",3,5,3,2,3,0,0
+Engineering Mathematics,Linear Algebra,em-eigen,Eigenvalues & eigenvectors,4,5,4,3,4,0,0
+Engineering Mathematics,Calculus,em-limits,"Limits, continuity & differentiability",4,5,4,3,1,0,3
+Engineering Mathematics,Linear Algebra,em-linear-systems,System of linear equations,4,5,4,3,0,3,1
+Engineering Mathematics,Discrete Mathematics,em-logic,Propositional & first-order logic,4,5,4,3,3,1,0
+Engineering Mathematics,Linear Algebra,em-matrices,Matrices & determinants,3,5,3,3,1,1,1
+Compiler Design,Optimisation,cd-local-opt,Local optimisation,2,4,2,2,1,0,1
+Computer Organization & Architecture,Memory & I/O,coa-io,I/O interface — interrupts & DMA,4,4,4,3,4,0,0
+Computer Organization & Architecture,Other,coa-other,Other — COA / performance,2,4,2,2,0,0,2
+Databases,Design & relational model,db-sql,SQL,2,4,2,1,0,1,1
+Databases,Design & relational model,db-tuple,Tuple calculus,2,4,2,2,2,0,0
+Operating System,Processes & synchronization,os-deadlock,Deadlock,3,4,2,2,0,2,1
+Operating System,Memory & files,os-files,File systems,2,4,2,2,0,0,2
+Algorithms,Design techniques,algo-design,"Greedy, dynamic programming & divide-and-conquer",2,3,2,2,1,0,1
+Compiler Design,Runtime & code generation,cd-icg,Intermediate code generation,2,3,2,2,2,0,0
+Compiler Design,Analysis & translation,cd-lexical,Lexical analysis,3,3,3,2,1,1,1
+Computer Networks,Fundamentals,cn-layering,Principles of layering,3,3,3,2,2,1,0
+Computer Networks,Fundamentals,cn-switching,Switching & performance metrics,2,3,2,2,2,0,0
+Databases,Design & relational model,db-relational,Relational algebra,2,3,2,1,1,0,1
+Engineering Mathematics,Discrete Mathematics,em-graphs-connectivity,Graphs — connectivity & spanning trees,2,3,2,2,1,0,1
+Engineering Mathematics,Calculus,em-integration,Integration,3,3,3,3,2,1,0
+Computer Networks,Transport & application,cn-dns-http,DNS & HTTP,2,2,2,2,1,1,0
+Databases,Design & relational model,db-er,ER model,2,2,2,1,2,0,0
+Engineering Mathematics,Discrete Mathematics,em-combinatorics,Combinatorics — counting,2,2,2,2,1,0,1
+Engineering Mathematics,Linear Algebra,em-lu,LU decomposition,1,2,1,1,0,1,0
+Engineering Mathematics,Calculus,em-maxmin,Maxima & minima,1,2,1,1,0,1,0
+Programming & Data Structures,Other,pds-other,Other — PDS,1,2,1,1,1,0,0
+Theory of Computation,Turing machines,toc-tm-undecidability,Turing machines & undecidability,2,2,2,2,2,0,0
+Compiler Design,Other,cd-other,Other — Compiler Design,1,1,1,1,1,0,0
+Computer Networks,Other,cn-other,Other — Computer Networks,1,1,1,1,1,0,0
+Computer Networks,Network layer,cn-routing,Distance-vector & link-state routing,1,1,1,1,1,0,0
+Computer Organization & Architecture,Instruction set & control,coa-alu,ALU & datapath design,1,1,1,1,0,1,0
+Databases,Other,db-other,Other — Databases,1,1,1,1,1,0,0
